@@ -9,10 +9,10 @@
   </parent>
 
   <groupId>org.springframework.samples</groupId>
-  <artifactId>spring-petclinic</artifactId>
+  <artifactId>AirSpringPetClinicIbrahim</artifactId>
   <version>4.0.0-SNAPSHOT</version>
 
-  <name>petclinic</name>
+  <name>AirSpringPetClinicIbrahim</name>
 
   <properties>
     <!-- Generic properties -->
